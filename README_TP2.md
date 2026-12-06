@@ -9,4 +9,4 @@
    le test statistique distance de Jensen-Shannon.
 3. Boucle de rétroaction (CT – Continuous Training) : Si dataset_drift == True de src/monitor.py, un réentrainement de modèle sera réalisé avec src/train.py qui sera 
    enregistré dans le registre MLflow s'il est validé et une image Docker sera construite.
-4. Preuves de validation : 
+4. Preuves de validation : ![Capture de data drift](data_drift.png) ![Capture d'actions](actions.png) 
