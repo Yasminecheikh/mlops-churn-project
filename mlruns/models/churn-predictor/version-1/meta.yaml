@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1796474031882
+current_stage: None
+description: ''
+last_updated_timestamp: 1796474031882
+name: churn-predictor
+run_id: be27e0a340c04678b3920bdbeac358cb
+run_link: ''
+source: file:///C:/Users/cheik/Downloads/MLOPS/mlops-churn-project/mlruns/193267789514213371/be27e0a340c04678b3920bdbeac358cb/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/cheik/Downloads/MLOPS/mlops-churn-project/mlruns/193267789514213371/be27e0a340c04678b3920bdbeac358cb/artifacts/model
+user_id: null
+version: 1

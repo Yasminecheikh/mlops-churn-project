@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/cheik/Downloads/MLOPS/mlops-churn-project/mlruns/193267789514213371/d6a0df8f1a0d4f678fb45cb60d01c84e/artifacts
+end_time: 1796473330258
+entry_point_name: ''
+experiment_id: '193267789514213371'
+lifecycle_stage: active
+run_id: d6a0df8f1a0d4f678fb45cb60d01c84e
+run_name: carefree-snail-881
+run_uuid: d6a0df8f1a0d4f678fb45cb60d01c84e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796473308356
+status: 3
+tags: []
+user_id: cheik

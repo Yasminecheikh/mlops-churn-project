@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/cheik/Downloads/MLOPS/mlops-churn-project/mlruns/193267789514213371/be27e0a340c04678b3920bdbeac358cb/artifacts
+end_time: 1796473271460
+entry_point_name: ''
+experiment_id: '193267789514213371'
+lifecycle_stage: active
+run_id: be27e0a340c04678b3920bdbeac358cb
+run_name: exultant-slug-609
+run_uuid: be27e0a340c04678b3920bdbeac358cb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796473249903
+status: 3
+tags: []
+user_id: cheik

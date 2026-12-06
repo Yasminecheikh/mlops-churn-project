@@ -1,0 +1,30 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "anciennete_mois",
+      "facture_mensuelle",
+      "appels_sav",
+      "type_contrat"
+    ],
+    "data": [
+      [
+        53,
+        76.29,
+        1,
+        "Un_an"
+      ],
+      [
+        47,
+        89.67,
+        3,
+        "Deux_ans"
+      ],
+      [
+        15,
+        67.29,
+        1,
+        "Un_an"
+      ]
+    ]
+  }
+}

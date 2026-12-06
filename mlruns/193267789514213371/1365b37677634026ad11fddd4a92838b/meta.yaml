@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/cheik/Downloads/MLOPS/mlops-churn-project/mlruns/193267789514213371/1365b37677634026ad11fddd4a92838b/artifacts
+end_time: 1796473214726
+entry_point_name: ''
+experiment_id: '193267789514213371'
+lifecycle_stage: active
+run_id: 1365b37677634026ad11fddd4a92838b
+run_name: judicious-conch-878
+run_uuid: 1365b37677634026ad11fddd4a92838b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796473190776
+status: 3
+tags: []
+user_id: cheik
